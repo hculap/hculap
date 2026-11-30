@@ -69,11 +69,11 @@ Free, questions in English.
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [What is artificial intelligence? A goal, not one technology.](https://szymonpaluch.com/blog/posts/what-is-artificial-intelligence?utm_source=github&utm_medium=readme) · 29 Nov 2026
 - [Your Claude badge on Credly: claim it, add a personal email, keep it](https://szymonpaluch.com/blog/posts/claude-certification-credly-badge?utm_source=github&utm_medium=readme) · 27 Nov 2026
 - [Claude exam registration problems: five fixes before you book](https://szymonpaluch.com/blog/posts/claude-exam-registration-problems?utm_source=github&utm_medium=readme) · 27 Nov 2026
 - [An agent for everything, or an agent per project](https://szymonpaluch.com/blog/posts/one-agent-per-project?utm_source=github&utm_medium=readme) · 26 Nov 2026
-- [Black Friday: $0 Claude exams for members and $50 for your first two months](https://szymonpaluch.com/blog/posts/black-friday-claude-exam-2026?utm_source=github&utm_medium=readme) · 26 Nov 2026
-- [AI and wellbeing at work: the rollout decides](https://szymonpaluch.com/blog/posts/ai-wellbeing-at-work?utm_source=github&utm_medium=readme) · 19 Nov 2026<!-- BLOG-POST-LIST:END -->
+- [Black Friday: $0 Claude exams for members and $50 for your first two months](https://szymonpaluch.com/blog/posts/black-friday-claude-exam-2026?utm_source=github&utm_medium=readme) · 26 Nov 2026<!-- BLOG-POST-LIST:END -->
 
 [All posts on the blog →](https://szymonpaluch.com/blog/?utm_source=github&utm_medium=readme)
 
