@@ -69,11 +69,11 @@ Free, questions in English.
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [CCAO-F exam guide from 7 December 2026](https://szymonpaluch.com/blog/posts/claude-certified-associate-foundations?utm_source=github&utm_medium=readme) · 7 Dec 2026
+- [CCDV-F exam guide from 7 December 2026](https://szymonpaluch.com/blog/posts/claude-certified-developer-foundations?utm_source=github&utm_medium=readme) · 7 Dec 2026
 - [Is ML-KEM still safe? What AI proved about post-quantum cryptography](https://szymonpaluch.com/blog/posts/is-ml-kem-still-safe?utm_source=github&utm_medium=readme) · 3 Dec 2026
 - [Is RSA-2048 broken? The rumor, the NSA advisory and the joint statement](https://szymonpaluch.com/blog/posts/is-rsa-2048-broken?utm_source=github&utm_medium=readme) · 3 Dec 2026
-- [Which encryption is still safe? RSA, elliptic curves, AES-256 and ML-KEM](https://szymonpaluch.com/blog/posts/which-encryption-is-still-safe?utm_source=github&utm_medium=readme) · 3 Dec 2026
-- [Quantum-safe encryption at home: what to do on your phone, laptop and crypto wallet](https://szymonpaluch.com/blog/posts/quantum-safe-encryption-for-individuals?utm_source=github&utm_medium=readme) · 3 Dec 2026
-- [PQC migration roadmap for companies: what to do in 2027, 2029 and 2031](https://szymonpaluch.com/blog/posts/pqc-migration-roadmap?utm_source=github&utm_medium=readme) · 3 Dec 2026<!-- BLOG-POST-LIST:END -->
+- [Which encryption is still safe? RSA, elliptic curves, AES-256 and ML-KEM](https://szymonpaluch.com/blog/posts/which-encryption-is-still-safe?utm_source=github&utm_medium=readme) · 3 Dec 2026<!-- BLOG-POST-LIST:END -->
 
 [All posts on the blog →](https://szymonpaluch.com/blog/?utm_source=github&utm_medium=readme)
 
