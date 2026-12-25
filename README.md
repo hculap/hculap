@@ -69,11 +69,11 @@ Free, questions in English.
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [An API framework on Rattle. Your agent has to prove its code.](https://szymonpaluch.com/blog/posts/introducing-proven?utm_source=github&utm_medium=readme) · 24 Dec 2026
 - [Christmas offer 2026: first three months of our Claude certification program for $50](https://szymonpaluch.com/blog/posts/christmas-claude-certification-2026?utm_source=github&utm_medium=readme) · 21 Dec 2026
 - [CCAO-F exam guide from 7 December 2026](https://szymonpaluch.com/blog/posts/claude-certified-associate-foundations?utm_source=github&utm_medium=readme) · 7 Dec 2026
 - [CCDV-F exam guide from 7 December 2026](https://szymonpaluch.com/blog/posts/claude-certified-developer-foundations?utm_source=github&utm_medium=readme) · 7 Dec 2026
-- [Is ML-KEM still safe? What AI proved about post-quantum cryptography](https://szymonpaluch.com/blog/posts/is-ml-kem-still-safe?utm_source=github&utm_medium=readme) · 3 Dec 2026
-- [Is RSA-2048 broken? The rumor, the NSA advisory and the joint statement](https://szymonpaluch.com/blog/posts/is-rsa-2048-broken?utm_source=github&utm_medium=readme) · 3 Dec 2026<!-- BLOG-POST-LIST:END -->
+- [Is ML-KEM still safe? What AI proved about post-quantum cryptography](https://szymonpaluch.com/blog/posts/is-ml-kem-still-safe?utm_source=github&utm_medium=readme) · 3 Dec 2026<!-- BLOG-POST-LIST:END -->
 
 [All posts on the blog →](https://szymonpaluch.com/blog/?utm_source=github&utm_medium=readme)
 
