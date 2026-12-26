@@ -24,11 +24,11 @@ I work on Claude (Claude Code, the Agent SDK, the API and MCP) and on OpenAI mod
 </tr>
 <tr>
 <td valign="top"><a href="https://szymonpaluch.com/implementation?utm_source=github&utm_medium=readme"><b>Implementation</b></a>: AI agents, RAG and automations, from idea to production.</td>
-<td valign="top"><a href="https://szymonpaluch.com/claude-certification-practice-exams?utm_source=github&utm_medium=readme"><b>Claude certification practice exams</b></a>: five free mock exams, 306 original questions, no account.</td>
+<td valign="top"><a href="https://szymonpaluch.com/claude-certification-practice-exams?utm_source=github&utm_medium=readme"><b>Claude certification practice exams</b></a>: free unofficial mocks with explanations and results by domain. No account needed.</td>
 </tr>
 <tr>
 <td valign="top"><a href="https://szymonpaluch.com/consulting?utm_source=github&utm_medium=readme"><b>Consulting</b></a>: AI strategy, AI audits and execution oversight.</td>
-<td valign="top"><a href="https://szymonpaluch.com/certified-ai-consultant-program?utm_source=github&utm_medium=readme"><b>Certified AI Consultant Program</b></a>: prepare for the Claude certifications with other consultants.</td>
+<td valign="top"><a href="https://szymonpaluch.com/certified-ai-consultant-program?utm_source=github&utm_medium=readme&amp;utm_campaign=cac-practice-community&amp;utm_content=profile"><b>Certified AI Consultant Program</b></a>: prepare with other consultants in live sessions and a private Discord. Paid membership by application.</td>
 </tr>
 <tr>
 <td valign="top"><a href="https://szymonpaluch.com/workshops?utm_source=github&utm_medium=readme"><b>Workshops</b></a>: Enterprise Agentic AI Masterclass, two days hands-on, up to 12 people.</td>
