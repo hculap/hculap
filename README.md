@@ -70,11 +70,11 @@ Free, questions in English.
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Your Claude practice exam result: where to start](https://szymonpaluch.com/blog/posts/claude-practice-exam-study-plan?utm_source=github&utm_medium=readme) · 30 Dec 2026
-- [A 14-day plan for your Claude exam, with an AI coach](https://szymonpaluch.com/blog/posts/claude-certification-study-plan?utm_source=github&utm_medium=readme) · 30 Dec 2026
-- [An API framework on Rattle. Your agent has to prove its code.](https://szymonpaluch.com/blog/posts/introducing-proven?utm_source=github&utm_medium=readme) · 24 Dec 2026
-- [Christmas offer 2026: first three months of our Claude certification program for $50](https://szymonpaluch.com/blog/posts/christmas-claude-certification-2026?utm_source=github&utm_medium=readme) · 21 Dec 2026
-- [CCAO-F exam guide from 7 December 2026](https://szymonpaluch.com/blog/posts/claude-certified-associate-foundations?utm_source=github&utm_medium=readme) · 7 Dec 2026<!-- BLOG-POST-LIST:END -->
+- [How to write an AI implementation brief so you can compare quotes](https://szymonpaluch.com/blog/posts/ai-implementation-brief?utm_source=github&utm_medium=readme) · 31 Dec 2026
+- [How to assess a certified AI consultant with a work sample](https://szymonpaluch.com/blog/posts/ai-consultant-work-sample?utm_source=github&utm_medium=readme) · 31 Dec 2026
+- [Who takes over your AI project? A handover drill for the team on call](https://szymonpaluch.com/blog/posts/ai-project-handover?utm_source=github&utm_medium=readme) · 31 Dec 2026
+- [Claude exam questions in Claude Code, Codex and Cursor](https://szymonpaluch.com/blog/posts/claude-exam-questions-in-claude-code?utm_source=github&utm_medium=readme) · 30 Dec 2026
+- [Your Claude practice exam result: where to start](https://szymonpaluch.com/blog/posts/claude-practice-exam-study-plan?utm_source=github&utm_medium=readme) · 30 Dec 2026<!-- BLOG-POST-LIST:END -->
 
 [All posts on the blog →](https://szymonpaluch.com/blog/?utm_source=github&utm_medium=readme)
 
