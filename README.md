@@ -1,7 +1,7 @@
 <a href="https://szymonpaluch.com/?utm_source=github&utm_medium=readme&utm_content=banner"><img src="assets/banner.png" width="100%" alt="Szymon Paluch, AI consultant. From AI strategy to production. No consulting bullshit."></a>
 
 <p align="center">
-  <a href="https://calendar.app.google/g4JFWBua3gCprNbc6"><img src="assets/btn-book-a-call.png" height="28" alt="Book a call"></a>
+  <a href="https://szymonpaluch.com/consultation?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-pilot-check&amp;utm_content=profile-call"><img src="assets/btn-book-a-call.png" height="28" alt="Book a call"></a>
   <a href="https://szymonpaluch.com/?utm_source=github&utm_medium=readme"><img src="assets/btn-website.png" height="28" alt="Website"></a>
   <a href="https://szymonpaluch.com/newsletter?utm_source=github&utm_medium=readme"><img src="assets/btn-newsletter.png" height="28" alt="Newsletter"></a>
   <a href="https://www.linkedin.com/in/szymonpaluch/"><img src="assets/btn-linkedin.png" height="28" alt="LinkedIn"></a>
@@ -40,7 +40,7 @@ I work on Claude (Claude Code, the Agent SDK, the API and MCP) and on OpenAI mod
 </tr>
 <tr>
 <td valign="top">
-<a href="https://calendar.app.google/g4JFWBua3gCprNbc6"><img src="assets/btn-book-a-call.png" height="28" alt="Book a call"></a><br>
+<a href="https://szymonpaluch.com/consultation?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-pilot-check&amp;utm_content=profile-call"><img src="assets/btn-book-a-call.png" height="28" alt="Book a call"></a><br>
 Not sure yet? <a href="https://szymonpaluch.com/assessment?utm_source=github&utm_medium=readme">Check your AI readiness first</a>: 12 questions, 4–5 minutes.
 </td>
 <td valign="top">
@@ -49,6 +49,14 @@ Free, questions in English.
 </td>
 </tr>
 </table>
+
+## Before you sign off on an AI pilot
+
+- [Compare the cost of two workflows](https://szymonpaluch.com/ai-agent-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=ai-pilot-check&utm_content=profile-cost). How much can you pay for the build if staff still have to correct the agent’s work?
+- [Test an agent before launch](https://szymonpaluch.com/ai-agent-testing?utm_source=github&utm_medium=readme&utm_campaign=ai-pilot-check&utm_content=profile-test). Run the cases with your team and take a list of fixes to the supplier.
+- [Plan a Claude pilot](https://szymonpaluch.com/claude-for-business?utm_source=github&utm_medium=readme&utm_campaign=ai-pilot-check&utm_content=profile-claude). Decide what the system can read and change, then plan how to check the result.
+
+The tools are free. If you want help with the project, [request a quote for a certified AI consultant or engineer](https://szymonpaluch.com/hire-certified-ai-consultants?utm_source=github&utm_medium=readme&utm_campaign=ai-pilot-check&utm_content=profile-hire#kontakt).
 
 ## Open source
 
@@ -101,6 +109,6 @@ Looking for a speaker on AI in production? See [Speaking](https://szymonpaluch.c
 
 <br>
 
-<a href="https://calendar.app.google/g4JFWBua3gCprNbc6"><img src="assets/footer.png" width="100%" alt="Next step: what is “we’re still testing it” AI costing you? Book a call."></a>
+<a href="https://szymonpaluch.com/consultation?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-pilot-check&amp;utm_content=profile-call"><img src="assets/footer.png" width="100%" alt="Next step: what is “we’re still testing it” AI costing you? Book a call."></a>
 
 No salesperson, no slides. You walk me through the problem and I tell you straight whether I have a sensible way to solve it and what it really costs.
