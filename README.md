@@ -78,11 +78,11 @@ The tools are free. If you want help with the project, [request a quote for a ce
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
-- [How to write an AI implementation brief so you can compare quotes](https://szymonpaluch.com/blog/posts/ai-implementation-brief?utm_source=github&utm_medium=readme) · 31 Dec 2026
-- [How to assess a certified AI consultant with a work sample](https://szymonpaluch.com/blog/posts/ai-consultant-work-sample?utm_source=github&utm_medium=readme) · 31 Dec 2026
-- [Who takes over your AI project? A handover drill for the team on call](https://szymonpaluch.com/blog/posts/ai-project-handover?utm_source=github&utm_medium=readme) · 31 Dec 2026
-- [Claude exam questions in Claude Code, Codex and Cursor](https://szymonpaluch.com/blog/posts/claude-exam-questions-in-claude-code?utm_source=github&utm_medium=readme) · 30 Dec 2026
-- [Your Claude practice exam result: where to start](https://szymonpaluch.com/blog/posts/claude-practice-exam-study-plan?utm_source=github&utm_medium=readme) · 30 Dec 2026<!-- BLOG-POST-LIST:END -->
+- [Claude Team vs Enterprise. When to add API costs](https://szymonpaluch.com/blog/posts/claude-team-vs-api?utm_source=github&utm_medium=readme) · 31 Dec 2026
+- [AI workflow automation. Which task comes first?](https://szymonpaluch.com/blog/posts/which-process-to-automate-first?utm_source=github&utm_medium=readme) · 31 Dec 2026
+- [How to test AI agents before launch](https://szymonpaluch.com/blog/posts/ai-agent-acceptance-testing?utm_source=github&utm_medium=readme) · 31 Dec 2026
+- [How to calculate AI ROI and set a budget](https://szymonpaluch.com/blog/posts/ai-project-payback?utm_source=github&utm_medium=readme) · 31 Dec 2026
+- [AI hallucinations. Did the chatbot invent a price?](https://szymonpaluch.com/blog/posts/chatbot-hallucinations-pricing?utm_source=github&utm_medium=readme) · 31 Dec 2026<!-- BLOG-POST-LIST:END -->
 
 [All posts on the blog →](https://szymonpaluch.com/blog/?utm_source=github&utm_medium=readme)
 
