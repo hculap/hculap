@@ -50,13 +50,13 @@ Free, questions in English.
 </tr>
 </table>
 
-## Before you sign off on an AI pilot
+## Buying AI for your team?
 
-- [Compare the cost of two workflows](https://szymonpaluch.com/ai-agent-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=ai-pilot-check&utm_content=profile-cost). How much can you pay for the build if staff still have to correct the agent’s work?
-- [Test an agent before launch](https://szymonpaluch.com/ai-agent-testing?utm_source=github&utm_medium=readme&utm_campaign=ai-pilot-check&utm_content=profile-test). Run the cases with your team and take a list of fixes to the supplier.
-- [Plan a Claude pilot](https://szymonpaluch.com/claude-for-business?utm_source=github&utm_medium=readme&utm_campaign=ai-pilot-check&utm_content=profile-claude). Decide what the system can read and change, then plan how to check the result.
+- **[Copy five questions for a vendor](https://szymonpaluch.com/ai-vendor-checklist?utm_source=github&utm_medium=readme&utm_campaign=ai-vendor-checklist-03&utm_content=profile-questions).** What will the first year cost? Who fixes problems after launch, and at what cost? Keep the questions your quote leaves open. [Print the one-page checklist](https://szymonpaluch.com/downloads/ai-vendor-checklist.pdf).
+- **[Ask for a live demo](https://szymonpaluch.com/ai-agent-testing?utm_source=github&utm_medium=readme&utm_campaign=ai-vendor-checklist-03&utm_content=profile-demo).** Choose **Store** and request the same return twice. Now ask to see the returns list. Is there just one entry?
+- **[Compare Claude Team prices](https://szymonpaluch.com/claude-for-business?utm_source=github&utm_medium=readme&utm_campaign=ai-vendor-checklist-03&utm_content=profile-seats).** Enter your headcount to compare a year up front with twelve monthly bills at US list prices.
 
-The tools are free. If you want help with the project, [request a quote for a certified AI consultant or engineer](https://szymonpaluch.com/hire-certified-ai-consultants?utm_source=github&utm_medium=readme&utm_campaign=ai-pilot-check&utm_content=profile-hire#kontakt).
+Already have a quote and a trial result? [Check the payback on your own numbers](https://szymonpaluch.com/ai-agent-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=ai-vendor-checklist-03&utm_content=profile-payback) or [request a quote for a certified AI consultant or engineer](https://szymonpaluch.com/hire-certified-ai-consultants?utm_source=github&utm_medium=readme&utm_campaign=ai-vendor-checklist-03&utm_content=profile-hire#kontakt).
 
 ## Open source
 
