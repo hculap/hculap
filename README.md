@@ -78,11 +78,11 @@ Already have a quote and a trial result? [Check the payback on your own numbers]
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Claude Team vs Enterprise. When to add API costs](https://szymonpaluch.com/blog/posts/claude-team-vs-api?utm_source=github&utm_medium=readme) · 31 Dec 2026
-- [AI workflow automation. Which task comes first?](https://szymonpaluch.com/blog/posts/which-process-to-automate-first?utm_source=github&utm_medium=readme) · 31 Dec 2026
-- [How to test AI agents before launch](https://szymonpaluch.com/blog/posts/ai-agent-acceptance-testing?utm_source=github&utm_medium=readme) · 31 Dec 2026
-- [How to calculate AI ROI and set a budget](https://szymonpaluch.com/blog/posts/ai-project-payback?utm_source=github&utm_medium=readme) · 31 Dec 2026
-- [AI hallucinations. Did the chatbot invent a price?](https://szymonpaluch.com/blog/posts/chatbot-hallucinations-pricing?utm_source=github&utm_medium=readme) · 31 Dec 2026<!-- BLOG-POST-LIST:END -->
+- [AI Predictions for 2027: 8 Forecasts You Can Check](https://szymonpaluch.com/blog/posts/ai-predictions-2027?utm_source=github&utm_medium=readme) · 1 Jan 2027
+- [Will AI Replace Software Engineers? 2027 Job Data](https://szymonpaluch.com/blog/posts/will-ai-replace-software-engineers?utm_source=github&utm_medium=readme) · 1 Jan 2027
+- [Forward Deployed Engineer Roadmap 2027 &lpar;With PDF&rpar;](https://szymonpaluch.com/blog/posts/forward-deployed-engineer-roadmap?utm_source=github&utm_medium=readme) · 1 Jan 2027
+- [AI Consultant Roadmap 2027: 6 Stages, Each With a Test](https://szymonpaluch.com/blog/posts/ai-consultant-roadmap?utm_source=github&utm_medium=readme) · 1 Jan 2027
+- [How to Become an AI Consultant in 2027: 4 Routes](https://szymonpaluch.com/blog/posts/how-to-become-an-ai-consultant?utm_source=github&utm_medium=readme) · 1 Jan 2027<!-- BLOG-POST-LIST:END -->
 
 [All posts on the blog →](https://szymonpaluch.com/blog/?utm_source=github&utm_medium=readme)
 
